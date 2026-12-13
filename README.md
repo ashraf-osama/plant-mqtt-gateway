@@ -102,19 +102,19 @@ The flags are published on a health tick (15–60 s) and added to the data messa
 
 ## Flow screenshots
 
-### WinCC 7.5 over OPC DA (CRL02)
+### WinCC 7.5 over OPC DA 
 ![OPC DA flow](opcda-wincc-flow.png)
 
-### WinCC 7.5 over OPC UA (SLL04)
+### WinCC 7.5 over OPC UA 
 ![OPC UA flow](opcua-wincc-flow.png)
 
-### WinCC 7.5 over OPC UA, two lines on one device (CGL03 & HNX03)
+### WinCC 7.5 over OPC UA, two lines on one device
 ![OPC UA two lines](opcua-wincc-two-lines-flow.png)
 
-### InTouch over DDE (CRL04)
+### InTouch over DDE 
 ![DDE flow](dde-intouch-flow.png)
 
-### Siemens S7-400 direct (PKL02)
+### Siemens S7-400 direct 
 ![S7 flow](s7-plc-flow.png)
 
 ---
