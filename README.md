@@ -126,7 +126,3 @@ The flags are published on a health tick (15–60 s) and added to the data messa
 - **OPC UA client**, **OPC DA client** (pure-JS DCOM), **DDE** (Windows), **S7** node packages
 - **KEPServerEX** MQTT client driver for the live frontend
 - NTP time sync to the plant time server, so timestamps are consistent across lines
-
-## Author
-
-**Ashraf Osama**, Automation Engineer
