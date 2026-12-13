@@ -10,10 +10,10 @@ Edge data-collection layer for a steel processing plant. Node-RED reads live pro
 
 | Source | Protocol | Lines | Node-RED pattern |
 |---|---|---|---|
-| **WinCC 7.5** | **OPC UA** | SLL04, CGL03, HNX03 | Subscription ("multiple reading") with session watchdog |
-| **WinCC 7.5** | **OPC DA** (classic DCOM) | CRL01, CRL02, HNX02 | Self-paced read loop: one read at a time |
-| **InTouch SCADA** | **DDE** | CRL04 | Tag batch → rate-limited DDE requests → join |
-| **Siemens S7-400 PLC** | **S7 (ISO-on-TCP)** | PKL02 | Direct PLC read, no SCADA in between |
+| **WinCC 7.5** | **OPC UA** | A, B, C | Subscription ("multiple reading") with session watchdog |
+| **WinCC 7.5** | **OPC DA** (classic DCOM) | D, E, F | Self-paced read loop: one read at a time |
+| **InTouch SCADA** | **DDE** | G | Tag batch → rate-limited DDE requests → join |
+| **Siemens S7-400 PLC** | **S7 (ISO-on-TCP)** | H | Direct PLC read, no SCADA in between |
 
 ---
 
